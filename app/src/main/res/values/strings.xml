@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">بصيرة المعادن</string>
+    <string name="nav_camera">الكاميرا</string>
+    <string name="nav_field_tests">الاختبارات</string>
+    <string name="nav_history">السجل</string>
+    <string name="nav_settings">الإعدادات</string>
+    <string name="disclaimer_banner">التحليل تقديري وليس يقيناً، ولا يغني عن تحليل مخبري معتمد قبل أي قرار مالي أو بيع أو شراء.</string>
+</resources>

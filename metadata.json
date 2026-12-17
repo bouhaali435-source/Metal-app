@@ -1,0 +1,6 @@
+{
+  "name": "بصيرة المعادن",
+  "description": "تطبيق وصول صوتي مخصص للمكفوفين للتعرف التقديري على الحديد والنحاس والذهب عبر الكاميرا والاهتزاز.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
